@@ -6,6 +6,20 @@ Plain markdown files are more manageable and can be easily edited and modified.
 
 The conversion is targeted toward a specific type of hugo projects made by [RantAI](https://github.com/RantAI-dev) and might not be generalized.:
 
+## Shell script
+
+The `convert_hugo_to_markdown.sh` shell script creates a new `output` directory inside the current Hugo project and copies there all files in `\content\docs` and `\assets\images`. It substitutes the HTML tags with the corresponding markdown syntax and adjusts the image links in the documents so that they can point to the right directories.
+
+### NOTE
+
+The script presumes to have the program `hugo2md` available in the path. Use:
+
+```bash
+cargo install --path .
+```
+
+from the project directory.
+
 ## AI Disclaimer
 
-This project was done using Claude Sonnet 4.5 code assistant in a [Perplexity](https://www.perplexity.ai) web session with several rounds of improvements. I am not personally against using AI coding assistant and this is my first attempt at some sort of real vibe coding. It worked very well. The code is not perfect and had some small syntactic problems (with the character \n that was rendered instead of using the escape) but it's good enough for the purpose.
+This project was done using Claude Sonnet 4.5 code assistant in a [Perplexity](https://www.perplexity.ai) web session with several rounds of improvements and some manual corrections.

@@ -4,6 +4,8 @@ Convertes [Hugo](https://gohugo.io/) projects into plain markdown files.
 
 Plain markdown files are more manageable and can be easily edited.
 
+*Hint:* I recommend using [MarkText](https://github.com/marktext/marktext), a truly wonderful free program for various systems to browse and edit markdown files.
+
 The conversion is targeted toward a specific type of hugo projects made by [RantAI](https://github.com/RantAI-dev) and might not be generalized.:
 
 ## Shell script

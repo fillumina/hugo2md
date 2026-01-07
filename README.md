@@ -2,7 +2,7 @@
 
 Convertes [Hugo](https://gohugo.io/) projects into plain markdown files.
 
-Plain markdown files are more manageable and can be easily edited and modified.
+Plain markdown files are more manageable and can be easily edited.
 
 The conversion is targeted toward a specific type of hugo projects made by [RantAI](https://github.com/RantAI-dev) and might not be generalized.:
 
